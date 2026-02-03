@@ -12,4 +12,5 @@ Find the py file [Here](https://github.com/andreas-agouridis/pingpong)
 -------------------------------------------------------------------
 
 License: [MIT License](LICENSE)
+
 © 2026 Andreas Agouridis
